@@ -57,7 +57,7 @@ export default function Home() {
             </a>
 
             <a
-              href="#contact"
+              href="/start-project"
               className="rounded-full border border-white/10 bg-white/[0.04] px-7 py-4 text-sm font-semibold uppercase tracking-[0.18em] text-white backdrop-blur-xl transition hover:-translate-y-1 hover:border-white/30 hover:bg-white/[0.08]"
             >
               Start a Project
@@ -468,7 +468,7 @@ export default function Home() {
           </p>
 
           <a
-            href="mailto:beedotdevelopment@gmail.com"
+            href="/start-project"
             className="mt-9 inline-flex rounded-full border border-yellow-400/30 bg-yellow-400/10 px-7 py-4 text-sm font-semibold uppercase tracking-[0.18em] text-yellow-300 transition hover:-translate-y-1 hover:bg-yellow-400/20"
           >
             Start a Conversation

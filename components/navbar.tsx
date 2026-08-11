@@ -10,7 +10,7 @@ export default function Navbar() {
       <div className="mx-auto flex max-w-7xl items-center justify-between rounded-2xl border border-white/10 bg-black/50 px-5 py-4 backdrop-blur-xl">
         
         {/* Brand */}
-        <a href="#" className="flex items-center gap-3">
+        <a href="/" className="flex items-center gap-3">
           <div className="relative h-10 w-10 overflow-hidden rounded-xl border border-yellow-400/20 bg-black">
   <Image
     src="/icon.png"
@@ -34,21 +34,21 @@ export default function Navbar() {
         {/* Desktop */}
         <nav className="hidden items-center gap-8 md:flex">
           {[
-            ["Work", "#work"],
-            ["Services", "#services"],
-            ["About", "#about"],
-          ].map(([name, href]) => (
-            <a
-              key={name}
-              href={href}
-              className="text-xs uppercase tracking-[0.18em] text-neutral-400 transition hover:text-white"
-            >
-              {name}
-            </a>
-          ))}
+  ["Work", "/#work"],
+  ["Services", "/#services"],
+  ["About", "/#about"],
+].map(([name, href]) => (
+  <a
+    key={name}
+    href={href}
+    className="text-xs uppercase tracking-[0.18em] text-neutral-400 transition hover:text-white"
+  >
+    {name}
+  </a>
+))}
 
           <a
-            href="#contact"
+            href="/#contact"
             className="rounded-full border border-yellow-400/30 bg-yellow-400/10 px-5 py-2.5 text-xs font-medium uppercase tracking-[0.16em] text-yellow-300 transition hover:bg-yellow-400/20"
           >
             Let's Talk
@@ -70,20 +70,20 @@ export default function Navbar() {
       {menuOpen && (
         <nav className="mx-auto mt-2 flex max-w-7xl flex-col gap-5 rounded-2xl border border-white/10 bg-black/90 p-6 backdrop-blur-xl md:hidden">
           {[
-            ["Work", "#work"],
-            ["Services", "#services"],
-            ["About", "#about"],
-            ["Contact", "#contact"],
-          ].map(([name, href]) => (
-            <a
-              key={name}
-              href={href}
-              onClick={() => setMenuOpen(false)}
-              className="text-sm uppercase tracking-[0.2em] text-neutral-300"
-            >
-              {name}
-            </a>
-          ))}
+  ["Work", "/#work"],
+  ["Services", "/#services"],
+  ["About", "/#about"],
+  ["Contact", "/#contact"],
+].map(([name, href]) => (
+  <a
+    key={name}
+    href={href}
+    onClick={() => setMenuOpen(false)}
+    className="text-sm uppercase tracking-[0.2em] text-neutral-300"
+  >
+    {name}
+  </a>
+))}
         </nav>
       )}
     </header>
